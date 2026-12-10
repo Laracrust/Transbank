@@ -21,7 +21,7 @@ pub async fn confirm(mut request: WebpayRequest) -> laravel::Result<&'static str
 ## Requirements
 
 * Rust 1.99 or later (edition 2024)
-* Laravel Rust 0.1 (`laravel-rust`)
+* Laravel Rust 0.3 (`laravel-rust`)
 
 ## Installation
 
