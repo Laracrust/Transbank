@@ -1,0 +1,32 @@
+[package]
+name = "laracrust-transbank"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+description = "Integrate Transbank Webpay Plus and Oneclick Mall payments in Laravel Rust."
+repository = "https://github.com/Laracrust/Transbank"
+include = [
+    "src/**",
+    "resources/**",
+    "Cargo.toml",
+    "README.md",
+    "LICENSE",
+]
+
+[features]
+default = []
+inertia = ["laravel-rust/inertia"]
+
+[dependencies]
+laravel-rust = { version = "0.1", default-features = false }
+rand = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_urlencoded = "0.7"
+thiserror = "2"
+tracing = "0.1"
+url = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.1", default-features = false, features = ["minijinja"] }

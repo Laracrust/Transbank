@@ -1,0 +1,9 @@
+<div class="flex items-center justify-center p-4">
+    <p>{{ redirecting }}</p>
+    <form id="transbank-emulator-return" action="{{ url }}" method="POST">
+        {% for item in params %}
+            <input type="hidden" name="{{ item.name }}" value="{{ item.value }}">
+        {% endfor %}
+    </form>
+    <script>document.getElementById('transbank-emulator-return').submit();</script>
+</div>
